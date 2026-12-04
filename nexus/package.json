@@ -1,0 +1,16 @@
+{
+  "name": "nexus",
+  "version": "6.7.4",
+  "description": "NEXUS — Night City cyberpunk open-world game (resource lifecycle, pooled entities and on-demand district streaming)",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "vendor": "node scripts/vendor.js",
+    "check": "node scripts/check-project.js",
+    "test": "node --test",
+    "build": "npm run check"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
